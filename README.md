@@ -6,6 +6,22 @@
 Explore the adventure with Melee moves, character sounds and knockback, plus
 Akaneia characters and optional enemy fighters.
 
+> **About this fork.** Super Melee 64 is made by **Memelees**
+> ([memelees/super-melee-64](https://github.com/memelees/super-melee-64)). This
+> fork adds the Windows setup fixes written by **Pathz0rum**
+> ([pull request 3](https://github.com/memelees/super-melee-64/pull/3)):
+>
+> - Install / Resume no longer stops at "Preparing Windows tools: gcc" with
+>   "Unsafe tool archive member".
+> - Setup keeps showing progress while it patches the disc and fetches sources,
+>   instead of looking frozen.
+> - Starting the game twice says it is already running, instead of blaming
+>   the save folder.
+>
+> Windows: install the official Setup.exe below, then apply the
+> [fix patch from this fork's releases](https://github.com/Slopathon/super-melee-64/releases).
+> All credit for the game goes to Memelees and for the fixes to Pathz0rum.
+
 <!-- DOWNLOAD_BUTTONS_START -->
 <p align="center">
   <a href="https://github.com/memelees/super-melee-64/releases/download/v0.6.0-beta.9/SuperMelee64-0.6.0-beta.9-mac-source-kit.zip"><img src="https://img.shields.io/badge/Download_for_Mac-2563EB?style=for-the-badge" alt="Download for Mac" height="44"></a>
